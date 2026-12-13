@@ -1,0 +1,52 @@
+file,state,device,scenario,multi_device,size_mb,md5,duplicate_of,packets,start,end,span_min,duration_min
+ActiveBroker/ActiveBroker.pcap,ActiveBroker,ALL (multi-device),ACTIVEBROKER,True,189.85,98e0f86cbeaff11c3e7f5d2679cbb2d3,,1981055.0,1699286919.982064,1700854111.11438,26119.85,1730.0
+Blink_Camera/Blink_Camera_LAN_MIC.pcap,Interaction,Blink_Camera,LAN_MIC,False,16.32,28c4ec0fed7c2f61714b1f0808fadffd,,21455.0,1701097889.535907,1701098238.904123,5.82,5.82
+Blink_Camera/Blink_Camera_LAN_WATCH.pcap,Interaction,Blink_Camera,LAN_WATCH,False,13.99,82f35fd244996f5a05616a62968bc8d3,,18821.0,1701096470.826135,1701096834.175194,6.06,6.06
+Blink_Camera/Blink_Camera_WAN_MIC.pcap,Interaction,Blink_Camera,WAN_MIC,False,16.35,4147d8c57c00f6a018df363204e86b63,,22173.0,1701097506.84481,1701097831.839027,5.42,5.42
+Blink_Camera/Blink_Camera_WAN_WATCH.pcap,Interaction,Blink_Camera,WAN_WATCH,False,11.19,f421ad553f8d411a1841093bd9ef66ed,,15857.0,1701097105.152293,1701097472.0746,6.12,6.12
+idle/Idle.pcap,Idle,ALL (multi-device),IDLE,True,73.72,74325526619c2d94601cd5ea6eec28f7,,328923.0,1698872400.205632,1699005599.764645,2219.99,1560.0
+interaction/Active.pcap,Active,ALL (multi-device),ACTIVE,True,406.06,387e944acb078f64a7a406464b2efc40,,1040643.0,1699286928.099553,1700854154.988479,26120.45,1727.0
+interaction/Blink_Camera_LAN_MIC.pcap,Interaction,Blink_Camera,LAN_MIC,False,16.32,28c4ec0fed7c2f61714b1f0808fadffd,Blink_Camera/Blink_Camera_LAN_MIC.pcap,,,,,
+interaction/Blink_Camera_LAN_WATCH.pcap,Interaction,Blink_Camera,LAN_WATCH,False,13.99,82f35fd244996f5a05616a62968bc8d3,Blink_Camera/Blink_Camera_LAN_WATCH.pcap,,,,,
+interaction/Blink_Camera_WAN_MIC.pcap,Interaction,Blink_Camera,WAN_MIC,False,16.35,4147d8c57c00f6a018df363204e86b63,Blink_Camera/Blink_Camera_WAN_MIC.pcap,,,,,
+interaction/Blink_Camera_WAN_WATCH.pcap,Interaction,Blink_Camera,WAN_WATCH,False,11.19,f421ad553f8d411a1841093bd9ef66ed,Blink_Camera/Blink_Camera_WAN_WATCH.pcap,,,,,
+interaction/Ecobee_Camera_LAN_MIC.pcap,Interaction,Ecobee_Camera,LAN_MIC,False,15.71,90c48d3fa457dcb5b0a87c2760d1522f,,38731.0,1701176125.716126,1701176474.163836,5.81,5.81
+interaction/Ecobee_Camera_LAN_WATCH.pcap,Interaction,Ecobee_Camera,LAN_WATCH,False,11.74,6b36a510e6a0194ea24131449a8d85cf,,36647.0,1701094819.549751,1701095934.659873,18.59,18.59
+interaction/Ecobee_Camera_WAN_MIC.pcap,Interaction,Ecobee_Camera,WAN_MIC,False,14.78,a350a6c1da18d37d49b6e8ef0fcb40c6,,35853.0,1701176570.08818,1701176929.8315,6.0,6.0
+interaction/Ecobee_Camera_WAN_WATCH.pcap,Interaction,Ecobee_Camera,WAN_WATCH,False,10.81,f1e6c231975d844128859593c95ce92c,,33376.0,1701095997.008527,1701096384.399189,6.46,6.46
+interaction/M1T_Camera_LAN_MIC.pcap,Interaction,M1T_Camera,LAN_MIC,False,7.35,5f38caa0f1afb2e7a269b8087f96867b,,16106.0,1701099387.003639,1701099860.645662,7.89,7.89
+interaction/M1T_Camera_LAN_PHOTO.pcap,Interaction,M1T_Camera,LAN_PHOTO,False,0.97,763f2d26f45df458c13425d32405e3be,,1439.0,1701098711.521506,1701098977.982556,4.44,4.44
+interaction/M1T_Camera_LAN_PRECORDING.pcap,Interaction,M1T_Camera,LAN_PRECORDING,False,4.59,572801d61607ac33967ed15ad27755aa,,8484.0,1701099001.653523,1701099357.386214,5.93,5.93
+interaction/M1T_Camera_LAN_WATCH.pcap,Interaction,M1T_Camera,LAN_WATCH,False,3.93,d2cdaee4245b007bde553db413b8127a,,11865.0,1701104510.235652,1701104788.493218,4.64,4.64
+interaction/M1T_Camera_WAN_MIC.pcap,Interaction,M1T_Camera,WAN_MIC,False,7.76,eae3a2b1138422d73a1f50cd2322b3b8,,17354.0,1701100887.685036,1701101214.900508,5.45,5.45
+interaction/M1T_Camera_WAN_PHOTO.pcap,Interaction,M1T_Camera,WAN_PHOTO,False,1.51,81fd11273e5adfeb000a575b8572b1cf,,5769.0,1701100306.784698,1701100467.228857,2.67,2.67
+interaction/M1T_Camera_WAN_RECORDING.pcap,Interaction,M1T_Camera,WAN_RECORDING,False,6.38,24df1953733783b9e37b8c619f0bdd63,,16442.0,1701100494.93648,1701100861.14548,6.1,6.1
+interaction/Multifunctional_Pager_LAN_APP.pcap,Interaction,Multifunctional_Pager,LAN_APP,False,0.06,d913eec7820ba74155e116b90fa4be75,,434.0,1701178875.649799,1701179384.193775,8.48,8.48
+interaction/Multifunctional_Pager_LAN_PHYSICAL.pcap,Interaction,Multifunctional_Pager,LAN_PHYSICAL,False,0.03,3a872f8848f28fb17ec86dac6e19d059,,202.0,1701179414.818274,1701180024.843699,10.17,10.17
+interaction/Multifunctional_Pager_WAN_APP.pcap,Interaction,Multifunctional_Pager,WAN_APP,False,0.04,a1e3d4a7bb3e3fa82d03fa968c8a6491,,202.0,1701178280.712882,1701178568.28485,4.79,4.79
+interaction/Multifunctional_Pager_WAN_PHYSICAL.pcap,Interaction,Multifunctional_Pager,WAN_PHYSICAL,False,0.02,d8fb6554ffd1cc8bfe0d141ddf68977b,,91.0,1701177847.660363,1701178243.016731,6.59,6.59
+interaction/Owltron_Camera_LAN_MIC.pcap,Interaction,Owltron_Camera,LAN_MIC,False,29.54,49b98bf4e1589e52875141355b87c0d9,,38911.0,1701102180.370342,1701102493.200269,5.21,5.21
+interaction/Owltron_Camera_LAN_PHOTO.pcap,Interaction,Owltron_Camera,LAN_PHOTO,False,6.53,58a795218ac2829a3e4fce54f230fa61,,8810.0,1701101670.416118,1701101814.525754,2.4,2.4
+interaction/Owltron_Camera_LAN_RECORDING.pcap,Interaction,Owltron_Camera,LAN_RECORDING,False,28.52,69f170e29aecaeeae8b4ba377bb9ff1e,,36662.0,1701101839.478613,1701102158.634925,5.32,5.32
+interaction/Owltron_Camera_LAN_WATCH.pcap,Interaction,Owltron_Camera,LAN_WATCH,False,22.18,b7efb4d0213a25fb4f747f41349b1d67,,30605.0,1701101343.533417,1701101655.336937,5.2,5.2
+interaction/Owltron_Camera_WAN_MIC.pcap,Interaction,Owltron_Camera,WAN_MIC,False,28.44,6a4cad0ed5b517220b6b92f4b5e0f219,,37326.0,1701102518.727024,1701102803.407672,4.74,4.74
+interaction/Owltron_Camera_WAN_PHOTO.pcap,Interaction,Owltron_Camera,WAN_PHOTO,False,4.43,465e4eddb0d8cfffc4cc3b2f08db2734,,5695.0,1701103259.924824,1701103382.528615,2.04,2.04
+interaction/Owltron_Camera_WAN_RECORDING.pcap,Interaction,Owltron_Camera,WAN_RECORDING,False,32.36,fb57a255ac8a5877bd955674932b4dbd,,40120.0,1701103604.931815,1701104239.147707,10.57,10.57
+interaction/SenseU_LAN_EMERGENCY.pcap,Interaction,SenseUBaby,LAN_EMERGENCY,False,0.04,5fcd6dad0e841afa6b49afcb444c6012,,216.0,1701182299.956235,1701182837.827186,8.96,8.96
+interaction/SenseU_WAN_EMERGENCY.pcap,Interaction,SenseUBaby,WAN_EMERGENCY,False,0.02,e75e84edc68b5e86dbfac0ef625bb9cd,,157.0,1701183051.629512,1701183808.845924,12.62,12.62
+interaction/Singcall_LAN_PHYSICAL.pcap,Interaction,Singcall,LAN_PHYSICAL,False,0.06,621a126168ecdd9bd4bdbb219581b48d,,419.0,1701177126.008265,1701177385.000555,4.32,4.32
+interaction/Singcall_WAN_PHYSICAL.pcap,Interaction,Singcall,WAN_PHYSICAL,False,0.05,2da4f3d81e23a447b75e59fb1bb11504,,334.0,1701177462.732679,1701177697.679705,3.92,3.92
+power/Blink_Mini_Camera_Power (1).pcap,Power,Blink_Camera,POWER,False,0.09,ff00fbaf62dcf334c20128df61f565d7,,568.0,1698250880.852573,1698252818.918135,32.3,20.0
+power/Blink_Mini_Camera_Power.pcap,Power,Blink_Camera,POWER,False,0.09,ff00fbaf62dcf334c20128df61f565d7,power/Blink_Mini_Camera_Power (1).pcap,,,,,
+power/Ecobee_Camera_Power (1).pcap,Power,Ecobee_Camera,POWER,False,1.36,22dd223f18983a70b3de124445bb0efd,,2651.0,1698248525.918281,1698250187.237351,27.69,27.69
+power/Ecobee_Camera_Power.pcap,Power,Ecobee_Camera,POWER,False,1.36,22dd223f18983a70b3de124445bb0efd,power/Ecobee_Camera_Power (1).pcap,,,,,
+power/M1T_Camera_Power (1).pcap,Power,M1T_Camera,POWER,False,0.12,a60acdb846f58a9152f5c612bc99a4ca,,413.0,1698253017.64791,1698254173.721728,19.27,19.27
+power/M1T_Camera_Power.pcap,Power,M1T_Camera,POWER,False,0.12,a60acdb846f58a9152f5c612bc99a4ca,power/M1T_Camera_Power (1).pcap,,,,,
+power/Multifunctional_Pager_Power (1).pcap,Power,Multifunctional_Pager,POWER,False,0.12,d020099bc8ca221e0654fead48a30041,,720.0,1698158876.433332,1698161006.76617,35.51,35.51
+power/Multifunctional_Pager_Power.pcap,Power,Multifunctional_Pager,POWER,False,0.12,d020099bc8ca221e0654fead48a30041,power/Multifunctional_Pager_Power (1).pcap,,,,,
+power/Owltron_Camera_Power (1).pcap,Power,Owltron_Camera,POWER,False,0.27,eacf03e125490d49d21f0d995c51c345,,1207.0,1698326115.015475,1698327808.393787,28.22,28.22
+power/Owltron_Camera_Power.pcap,Power,Owltron_Camera,POWER,False,0.27,eacf03e125490d49d21f0d995c51c345,power/Owltron_Camera_Power (1).pcap,,,,,
+power/SenseUBaby_Power (1).pcap,Power,SenseUBaby,POWER,False,0.04,f4da82c0bcff354e926c07a502cc31ae,,352.0,1698329529.796184,1698330897.906844,22.8,22.8
+power/SenseUBaby_Power.pcap,Power,SenseUBaby,POWER,False,0.04,f4da82c0bcff354e926c07a502cc31ae,power/SenseUBaby_Power (1).pcap,,,,,
+power/Singcall_Power (1).pcap,Power,Singcall,POWER,False,0.08,f8c7fbe45be07dd54dcf3757de97ccd7,,506.0,1698156837.806389,1698158423.868574,26.43,26.43
+power/Singcall_Power.pcap,Power,Singcall,POWER,False,0.08,f8c7fbe45be07dd54dcf3757de97ccd7,power/Singcall_Power (1).pcap,,,,,

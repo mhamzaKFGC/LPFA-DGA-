@@ -1,0 +1,8 @@
+device,hours_recorded,questions,q_per_hour_idle,q_per_hour_active,q_per_hour_power,n_names,n_slds,names,qtype_mix,median_gap_s,main_timer_s,burst_share_%,empty_5min_windows_idle_%,mean_entropy,median_latency_ms,nxdomain
+Ecobee camera,55.85,7854,134.88,143.49,171.82,12,6,home-monitor.ecobee.com:6312; metrics.pl-prod.ecobee.com:666; arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com:438; logs-01.loggly.com:184; global.turn.twilio.com:71; mqtt.prod.encore.ecobee.com:46; mqtt.2030.ltsapis.goog:38; global.stun.twilio.com:36; events.ecobee.com:24; arthurbee.cocoon.life:22; home-fw.ecobee.com:12; cm-idt.ecobee.com:5,A:50%; AAAA:50%,0.01,60.0,51.69,0.32,2.52,197.09,0.0
+SenseU baby monitor,55.5,2021,39.05,34.44,32.0,2,1,mq.us.sense-u.com:1091; v2.sense-u.com:930,A:100%,0.09,5.0,59.18,27.8,1.0,243.44,0.0
+Owltron camera,56.0,1050,19.06,18.96,0.0,1,1,1.137.168.192.in-addr.arpa:1050,PTR:100%,188.9,190.0,0.0,0.32,0.0,166.19,0.0
+Multifunctional pager,55.78,333,5.42,6.63,0.0,2,1,m2.tuyaus.com:294; a3.tuyaus.com:39,A:100%,414.47,50.0,8.41,67.73,1.0,186.32,0.0
+Singcall nurse call,29.2,100,,3.45,0.0,2,1,m2.tuyaus.com:92; a3.tuyaus.com:8,A:100%,1.0,20.0,35.0,,1.0,188.01,0.0
+M1T camera,55.75,78,0.0,1.87,160.0,3,3,apis-us-west.arenti.net:50; meari-us.oss-us-west-1.aliyuncs.com:22; us.mearicloud.com:6,A:50%; AAAA:50%,0.3,65.0,65.38,100.0,2.34,627.3,0.0
+Blink camera,55.8,28,0.0,0.55,37.89,5,1,rest-hw-u053.immedia-semi.com:15; ccs-u053.immedia-semi.com:5; is-cam-u053.immedia-semi.com:5; m2-cam-u053.immedia-semi.com:2; rest-u053.immedia-semi.com:1,A:100%,2.26,5.0,35.71,100.0,3.14,460.22,0.0

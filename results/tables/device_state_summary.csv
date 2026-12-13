@@ -1,0 +1,45 @@
+device,state,captures,capture_hours,dns_queries,lab_artifact_queries,unique_domains,unique_slds,nxdomain,nxdomain_ratio,queries_per_hour,empty_window_pct,iat_median_s,iat_p90_s,aaaa_share,mean_qname_len,mean_qname_entropy,mdns_msgs,remote_public_ips,tls_sni_names,top_domains,top_sni
+Blink_Camera,Power,1,0.33,12,0,3,1,0,0.0,36.0,85.7,1.12,537.3,0.0,27.8,3.78,0,8,1,rest-hw-u053.immedia-semi.com (6); ccs-u053.immedia-semi.com (3); is-cam-u053.immedia-semi.com (3),immedia-semi.com (12)
+Blink_Camera,Interaction,4,0.39,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,11,1,,immedia-semi.com (14)
+Blink_Camera,Idle,1,26.0,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,1,0,,
+Blink_Camera,Active,1,28.78,16,0,5,1,0,0.0,0.6,99.8,3.09,416179.4,0.0,28.1,3.81,0,18,1,rest-hw-u053.immedia-semi.com (9); m2-cam-u053.immedia-semi.com (2); ccs-u053.immedia-semi.com (2); is-cam-u053.immedia-semi.com (2); rest-u053.immedia-semi.com (1),immedia-semi.com (17)
+Ecobee_Camera,Power,1,0.46,63,0,8,4,0,0.0,136.5,67.9,0.14,56.7,0.476,25.4,3.46,25,8,8,home-monitor.ecobee.com (18); mqtt.2030.ltsapis.goog (12); arthurbee.cocoon.life (6); metrics.pl-prod.ecobee.com (6); events.ecobee.com (6); home-fw.ecobee.com (6),home-monitor.ecobee.com (9); mqtt.2030.ltsapis.goog (6); cm-idt.ecobee.com (3); metrics.pl-prod.ecobee.com (3)
+Ecobee_Camera,Interaction,4,0.61,124,24,6,4,0,0.0,201.8,41.0,0.0,50.8,0.403,23.3,3.52,0,32,4,global.turn.twilio.com (48); home-monitor.ecobee.com (34); global.stun.twilio.com (24); logs-01.loggly.com (12); arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com (4); metrics.pl-prod.ecobee.com (2),home-monitor.ecobee.com (17); logs-01.loggly.com (6); arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com (2); metrics.pl-prod.ecobee.com (1)
+Ecobee_Camera,Idle,1,26.0,3509,0,9,5,0,0.0,135.0,0.4,0.01,60.2,0.5,23.9,3.33,9,13,9,home-monitor.ecobee.com (3110); metrics.pl-prod.ecobee.com (310); arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com (54); mqtt.2030.ltsapis.goog (14); logs-01.loggly.com (8); arthurbee.cocoon.life (6),home-monitor.ecobee.com (1555); metrics.pl-prod.ecobee.com (155); arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com (27); mqtt.2030.ltsapis.goog (7)
+Ecobee_Camera,Active,1,28.78,4154,12,12,6,0,0.0,144.3,2.5,0.01,60.2,0.499,26.7,3.39,9,47,9,home-monitor.ecobee.com (3148); arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com (374); metrics.pl-prod.ecobee.com (346); logs-01.loggly.com (164); mqtt.prod.encore.ecobee.com (46); global.turn.twilio.com (23),home-monitor.ecobee.com (1574); arthur-production-storage-us-east-1.s3-accelerate.amazonaws.com (187); metrics.pl-prod.ecobee.com (173); logs-01.loggly.com (89)
+M1T_Camera,Power,1,0.32,24,0,2,2,0,0.0,74.7,85.0,0.3,1.3,0.5,21.5,3.48,0,4,1,apis-us-west.arenti.net (18); us.mearicloud.com (6),apis-us-west.arenti.net (9)
+M1T_Camera,Interaction,7,0.62,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,13,0,,
+M1T_Camera,Idle,1,26.0,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,1,0,,
+M1T_Camera,Active,1,28.78,54,0,2,2,0,0.0,1.9,99.0,0.31,144.4,0.5,27.9,3.62,0,15,1,apis-us-west.arenti.net (32); meari-us.oss-us-west-1.aliyuncs.com (22),apis-us-west.arenti.net (16)
+Multifunctional_Pager,Power,1,0.59,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,2,0,,
+Multifunctional_Pager,Interaction,4,0.5,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,6,0,,
+Multifunctional_Pager,Idle,1,26.0,141,0,2,1,0,0.0,5.4,91.9,435.24,1877.3,0.0,13.0,3.24,0,24,0,m2.tuyaus.com (125); a3.tuyaus.com (16),
+Multifunctional_Pager,Active,1,28.78,192,0,2,1,0,0.0,6.7,91.3,344.94,1497.4,0.0,13.0,3.24,0,24,0,m2.tuyaus.com (169); a3.tuyaus.com (23),
+Owltron_Camera,Power,1,0.47,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,6,2,,a2.tuyaus.com (27); h2.iot-dns.com (2)
+Owltron_Camera,Interaction,7,0.59,5,0,1,1,0,0.0,8.5,87.5,192.94,193.1,0.0,26.0,3.61,0,37,1,1.137.168.192.in-addr.arpa (5),a2.tuyaus.com (14)
+Owltron_Camera,Idle,1,26.0,496,0,1,1,0,0.0,19.1,68.2,188.84,188.9,0.0,26.0,3.61,0,2,1,1.137.168.192.in-addr.arpa (496),a2.tuyaus.com (95)
+Owltron_Camera,Active,1,28.78,549,0,1,1,0,0.0,19.1,68.2,188.96,189.1,0.0,26.0,3.61,0,17,2,1.137.168.192.in-addr.arpa (549),a2.tuyaus.com (142); ty-us-storage30.s3.us-west-2.amazonaws.com (88)
+SenseUBaby,Power,1,0.38,8,0,2,1,0,0.0,21.1,87.0,0.51,539.9,0.0,15.1,3.3,0,2,0,v2.sense-u.com (5); mq.us.sense-u.com (3),
+SenseUBaby,Interaction,2,0.36,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,1,0,,
+SenseUBaby,Idle,1,26.0,1016,0,2,1,0,0.0,39.1,81.2,0.03,436.8,0.0,15.6,3.27,0,2,0,mq.us.sense-u.com (537); v2.sense-u.com (479),
+SenseUBaby,Active,1,28.78,997,0,2,1,0,0.0,34.6,81.9,0.17,464.7,0.0,15.7,3.27,0,2,0,mq.us.sense-u.com (551); v2.sense-u.com (446),
+Singcall,Power,1,0.44,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,6,0,,
+Singcall,Interaction,2,0.14,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,2,0,,
+Singcall,Active,1,28.78,100,0,2,1,0,0.0,3.5,99.5,1.0,22.0,0.0,13.0,3.24,0,9,0,m2.tuyaus.com (92); a3.tuyaus.com (8),
+unknown_00:0c:29:b9:07:00,ActiveBroker,1,28.83,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,66,0,0,,
+unknown_00:0c:29:b9:07:f6,ActiveBroker,1,28.83,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,70,0,0,,
+unknown_00:27:10:cb:17:60,Idle,1,26.0,23892,0,32,10,753,0.0315,918.9,18.2,1.5,5.2,0.585,27.7,3.64,55,1,0,connectivity-check.ubuntu.com (20856); ntp.ubuntu.com (1057); api.snapcraft.io (202); packages.emqx.com (96); dl.google.com (95); download.docker.com (94),
+unknown_00:27:10:cb:17:60,Active,1,28.78,1374,0,6,4,0,0.0,47.7,47.0,77.37,185.4,0.523,28.6,3.68,60,19,4,connectivity-check.ubuntu.com (1328); api.snapcraft.io (36); canonical-lgw01.cdn.snapcraftcontent.com (4); changelogs.ubuntu.com (2); ntp.ubuntu.com (2); cdn.fwupd.org (2),api.snapcraft.io (23); canonical-lgw01.cdn.snapcraftcontent.com (2); cdn.fwupd.org (2); changelogs.ubuntu.com (1)
+unknown_00:e0:4c:78:78:21,ActiveBroker,1,28.83,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,64,0,0,,
+unknown_30:de:4b:e2:06:4a,Idle,1,26.0,26,0,1,1,0,0.0,1.0,98.3,3600.19,3600.2,0.0,13.0,3.24,0,1,0,time.nist.gov (26),
+unknown_30:de:4b:e2:06:4a,Active,1,28.78,27,0,1,1,0,0.0,0.9,98.4,3600.26,82805.2,0.0,13.0,3.24,0,1,0,time.nist.gov (27),
+unknown_30:de:4b:e2:1c:a6,Idle,1,26.0,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,0,0,,
+unknown_30:de:4b:e2:1c:a6,Active,1,28.78,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,0,0,,
+unknown_a4:bb:6d:5c:b7:a9,ActiveBroker,1,28.83,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,0,0,0,,
+unknown_aa:d9:de:46:81:bb,Active,1,28.78,54,0,27,12,1,0.0185,1.9,99.8,0.04,6.2,0.0,23.3,3.49,28,24,13,a1.tuyaus.com (4); sailormoon.tuyaus.com (4); m1.tuyaus.com (3); ocsp2-lb.apple.com.akadns.net (2); configuration.ls.apple.com (2); e10499.dsce9.akamaiedge.net (2),pba.apple.com (6); mesu.apple.com (3); ocsp2.apple.com (3); sailormoon.tuyaus.com (3)
+unknown_d4:81:d7:97:d0:29,Idle,1,26.0,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,104,0,0,,
+unknown_d4:81:d7:97:d0:29,Active,1,28.78,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,70,0,0,,
+unknown_d4:81:d7:e4:2c:eb,Idle,1,26.0,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,8,0,0,,
+unknown_d4:81:d7:e4:2c:eb,Active,1,28.78,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,8,0,0,,
+unknown_e6:aa:e4:09:fc:8a,Idle,1,26.0,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,116,0,0,,
+unknown_e6:aa:e4:09:fc:8a,Active,1,28.78,0,0,0,0,0,0.0,0.0,100.0,,,0.0,,,234,0,0,,

@@ -1,0 +1,17 @@
+# Datasets are large: never commit them (PCAPs, scan caches, installers)
+data/
+*.pcap
+*.pcapng
+*.csv.gz
+*.exe
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.jupyter_runtime/
+.venv/
+venv/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
