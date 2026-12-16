@@ -9,7 +9,7 @@ Medical IoT devices in hospitals can be infected by malware that uses Domain Gen
 | Folder | What goes there |
 |---|---|
 | `data/` | CICIoMT2024 profiling PCAPs: `power/`, `interaction/` (incl. `Active.pcap`), `idle/`, `ActiveBroker/`; `processed/scan/` = cache of `iomt_scan.py` (not committed to git) |
-| `src/` | Python code: `cic_dns_analysis.py` (complete per-device DNS analysis), `iomt_scan.py` (packet scanner used by the notebooks) |
+| `src/` | Python code: `cic_dns_analysis.py` (complete per-device DNS analysis), `iomt_scan.py` (packet scanner used by the notebooks), `dns_responses.py` (DNS responses per device) |
 | `notebooks/` | Exploratory analysis notebooks |
 | `docs/` | Simulator spec, notes, meeting/update logs |
 | `results/figures/`, `results/tables/` | Plots and tables for the paper |
@@ -26,6 +26,13 @@ python src/cic_dns_analysis.py --data data --out results --window 60
 About 3 minutes for 2.3 GB of PCAPs. Writes `results/report.md`, `results/tables/*.csv` and `results/figures/fig1..fig9` (PNG + PDF). Devices are identified by MAC address (`results/tables/mac_map.csv`); exact duplicate PCAPs are skipped automatically.
 
 The notebooks (`notebooks/01_new_dataset_walkthrough.ipynb`, `notebooks/02_dns_analysis.ipynb`) give the same analysis step by step; their figures are in `results/figures/dns/` and the simulator device profile in `results/tables/dns_device_profile.csv`.
+
+### DNS responses per device
+```
+python src/iomt_scan.py --data data --out data/processed/scan
+python src/dns_responses.py --scan data/processed/scan --out results/tables
+```
+Writes `results/tables/dns_responses_per_device.csv` (one row per device and state, plus an `All` row) and `results/tables/dns_responses_per_domain.csv` (one row per device and queried name, with resolved IPs).
 
 ## Milestone 1 (current)
 1. **Per-device DNS analysis of CICIoMT2024**: query volume, NXDOMAIN rate, unique domains, query timing per device.

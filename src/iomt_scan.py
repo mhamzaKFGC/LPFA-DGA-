@@ -8,7 +8,7 @@ it reads each packet once and collects:
   files.csv     one row per pcap: folder (state), device, scenario, packets, bytes, start/end, md5
   hosts.csv     one row per (pcap, source MAC, source IP): packets and bytes sent
   protocols.csv one row per (pcap, protocol bucket): packets (DNS, mDNS, MQTT, TLS/HTTPS, ...)
-  dns.csv       one row per DNS message (query or response) with source MAC
+  dns.csv       one row per DNS message (query or response): MACs, rcode, answer records, TTL
   sni.csv       one row per (pcap, source MAC, TLS SNI name): count
   timeline.csv  packets per (pcap, minute)
 
@@ -119,8 +119,31 @@ def parse_dns(msg):
     if off + 4 > len(msg):
         return None
     qtype = struct.unpack("!H", msg[off:off + 2])[0]
-    return {"tid": tid, "is_response": bool(flags & 0x8000), "rcode": flags & 0x000F,
-            "qname": qname, "qtype": QTYPES.get(qtype, str(qtype)), "ancount": an}
+    is_resp = bool(flags & 0x8000)
+    answers, ttls = [], []
+    if is_resp and an:
+        p = off + 4
+        for _ in range(min(an, 50)):          # answer section: type, TTL and data of each record
+            _, p = read_name(msg, p)
+            if p + 10 > len(msg):
+                break
+            rtype, _, ttl, rdlen = struct.unpack("!HHIH", msg[p:p + 10])
+            p += 10
+            rdata = msg[p:p + rdlen]
+            if rtype == 1 and rdlen == 4:
+                val = ip_str(rdata)
+            elif rtype == 28 and rdlen == 16:
+                val = ip_str(rdata)
+            elif rtype in (5, 12, 2):
+                val = read_name(msg, p)[0]
+            else:
+                val = ""
+            answers.append(f"{QTYPES.get(rtype, str(rtype))}:{val}")
+            ttls.append(ttl)
+            p += rdlen
+    return {"tid": tid, "is_response": is_resp, "rcode": flags & 0x000F,
+            "qname": qname, "qtype": QTYPES.get(qtype, str(qtype)), "ancount": an,
+            "answers": "|".join(answers), "min_ttl": min(ttls) if ttls else None}
 
 
 def tls_sni(payload):
@@ -246,7 +269,8 @@ def scan_file(path, rel):
         if bucket in ("DNS", "mDNS"):
             d = parse_dns(payload[2:] if tcp else payload)
             if d:
-                dns.append({"ts": ts, "src_mac": mac_str(smac), "src": ip_str(src), "dst": ip_str(dst),
+                dns.append({"ts": ts, "src_mac": mac_str(smac), "dst_mac": mac_str(pkt[0:6]),
+                            "src": ip_str(src), "dst": ip_str(dst),
                             "proto": "mdns" if bucket == "mDNS" else ("tcp" if tcp else "udp"), **d})
         elif tcp and dp == 443 and payload[:1] == b"\x16":
             s = tls_sni(payload)

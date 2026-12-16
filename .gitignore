@@ -1,4 +1,4 @@
-# Datasets are large: never commit them (PCAPs, scan caches, installers)
+# Datasets are large and come from CICIoMT2024: never commit them
 data/
 *.pcap
 *.pcapng
