@@ -1,0 +1,65 @@
+{
+  "device_id": "m1t",
+  "group": "iomt",
+  "ip": "10.10.0.16",
+  "mac": "f4:b1:9c:c9:79:ff",
+  "observability": "full",
+  "table_name": "M1T_Camera",
+  "cache_policy": "honour_ttl",
+  "a_aaaa_gap_ms": [
+    45.4,
+    82.9
+  ],
+  "observed_hours": 55.72,
+  "reboots_per_day": 0.14285714285714285,
+  "names": [
+    {
+      "name": "apis-us-west.arenti.net",
+      "ttl": 51.5,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "DATA",
+      "events": 35,
+      "timer_s": 5731.2,
+      "median_gap_s": 62.08,
+      "jitter": 0.5,
+      "boot_delay_s": 5.6
+    },
+    {
+      "name": "meari-us.oss-us-west-1.aliyuncs.com",
+      "ttl": 60.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "DATA",
+      "events": 12,
+      "timer_s": 16716.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "us.mearicloud.com",
+      "ttl": 2728.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "DATA",
+      "events": 3,
+      "timer_s": 66864.0,
+      "jitter": 0.5,
+      "boot_delay_s": 8.0
+    }
+  ],
+  "nx_template": [],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  }
+}

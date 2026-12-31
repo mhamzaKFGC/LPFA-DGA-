@@ -1,0 +1,9 @@
+.:53 {
+  errors
+  log
+  cache {
+    success 9984 3600 5
+    denial 9984 3600 5
+  }
+  forward . 10.10.0.3
+}

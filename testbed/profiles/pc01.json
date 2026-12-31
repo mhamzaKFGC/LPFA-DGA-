@@ -1,0 +1,330 @@
+{
+  "device_id": "pc01",
+  "group": "pc",
+  "ip": "10.10.0.21",
+  "mac": "00:27:10:cb:17:60",
+  "observability": "full",
+  "table_name": "lab_ubuntu_pc",
+  "cache_policy": "no_cache",
+  "a_aaaa_gap_ms": [
+    0.0,
+    1.2
+  ],
+  "observed_hours": 54.78,
+  "reboots_per_day": 0.07142857142857142,
+  "names": [
+    {
+      "name": "connectivity-check.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 12944,
+      "timer_s": 15.24,
+      "median_gap_s": 3.75,
+      "jitter": 0.5
+    },
+    {
+      "name": "ntp.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 60,
+      "timer_s": 3286.8,
+      "median_gap_s": 2068.13,
+      "jitter": 0.02
+    },
+    {
+      "name": "api.snapcraft.io",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 30,
+      "timer_s": 6573.6,
+      "median_gap_s": 1500.01,
+      "jitter": 0.5
+    },
+    {
+      "name": "download.virtualbox.org",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 8,
+      "timer_s": 24651.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "security.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 8,
+      "timer_s": 24651.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "_https._tcp.ppa1.novemberain.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "SRV"
+      ],
+      "ttl_source": "SYN",
+      "events": 6,
+      "timer_s": 32868.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "ca.archive.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 5,
+      "timer_s": 39441.6,
+      "jitter": 0.5
+    },
+    {
+      "name": "cdn.fwupd.org",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 3,
+      "timer_s": 65736.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "download.docker.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 3,
+      "timer_s": 65736.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "esm.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 3,
+      "timer_s": 65736.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "packages.microsoft.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 3,
+      "timer_s": 65736.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "canonical-lgw01.cdn.snapcraftcontent.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 2,
+      "jitter": 0.5
+    },
+    {
+      "name": "dl.google.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 2,
+      "jitter": 0.5
+    },
+    {
+      "name": "motd.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 2,
+      "jitter": 0.5
+    },
+    {
+      "name": "packages.emqx.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 2,
+      "jitter": 0.5
+    },
+    {
+      "name": "ppa1.novemberain.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 2,
+      "jitter": 0.5
+    },
+    {
+      "name": "changelogs.ubuntu.com",
+      "ttl": 300.0,
+      "qtypes": [
+        "A",
+        "AAAA"
+      ],
+      "ttl_source": "SYN",
+      "events": 1,
+      "jitter": 0.5
+    }
+  ],
+  "nx_template": [
+    {
+      "pattern": "_http._tcp.ca.archive.ubuntu.com",
+      "qtype": "SRV",
+      "per_hour": 1.479,
+      "count": 81
+    },
+    {
+      "pattern": "1.0.17.172.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.821,
+      "count": 45
+    },
+    {
+      "pattern": "1.122.168.192.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.821,
+      "count": 45
+    },
+    {
+      "pattern": "_https._tcp.motd.ubuntu.com",
+      "qtype": "SRV",
+      "per_hour": 0.821,
+      "count": 45
+    },
+    {
+      "pattern": "1.0.18.172.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.803,
+      "count": 44
+    },
+    {
+      "pattern": "1.85.16.172.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.803,
+      "count": 44
+    },
+    {
+      "pattern": "_https._tcp.download.virtualbox.org",
+      "qtype": "SRV",
+      "per_hour": 0.803,
+      "count": 44
+    },
+    {
+      "pattern": "_https._tcp.packages.emqx.com",
+      "qtype": "SRV",
+      "per_hour": 0.803,
+      "count": 44
+    },
+    {
+      "pattern": "1.143.16.172.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.785,
+      "count": 43
+    },
+    {
+      "pattern": "_https._tcp.esm.ubuntu.com",
+      "qtype": "SRV",
+      "per_hour": 0.785,
+      "count": 43
+    },
+    {
+      "pattern": "250.137.168.192.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.767,
+      "count": 42
+    },
+    {
+      "pattern": "_http._tcp.security.ubuntu.com",
+      "qtype": "SRV",
+      "per_hour": 0.767,
+      "count": 42
+    },
+    {
+      "pattern": "_https._tcp.download.docker.com",
+      "qtype": "SRV",
+      "per_hour": 0.767,
+      "count": 42
+    },
+    {
+      "pattern": "1.3.0.10.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.748,
+      "count": 41
+    },
+    {
+      "pattern": "_http._tcp.packages.microsoft.com",
+      "qtype": "SRV",
+      "per_hour": 0.748,
+      "count": 41
+    },
+    {
+      "pattern": "_https._tcp.dl.google.com",
+      "qtype": "SRV",
+      "per_hour": 0.694,
+      "count": 38
+    },
+    {
+      "pattern": "1.0.19.172.in-addr.arpa",
+      "qtype": "PTR",
+      "per_hour": 0.529,
+      "count": 29
+    }
+  ],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  },
+  "note": "Built from the lab Ubuntu PC trace (Linux workstation, not Windows). NXDOMAIN template: 753 responses, 17 names."
+}

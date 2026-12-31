@@ -1,0 +1,45 @@
+# Minimal lab. Run with lab/run_lab.sh (it sets START_TS, RUN_DIR, SCENARIO_FILE).
+# NOT YET RUN: written without a Docker engine. Expect small fixes on the first run.
+x-device: &device
+  build: {context: .., dockerfile: lab/client/Dockerfile}
+  depends_on: [resolver, zeek, capture]
+  environment: &env
+    START_TS: ${START_TS}
+    SCENARIO: /app/scenarios/${SCENARIO_FILE}
+    RESOLVER: 10.10.0.2
+    OUT: /out
+    TZ: UTC
+  volumes: ["${RUN_DIR}:/out"]
+services:
+  upstream:
+    image: coredns/coredns:1.11.3
+    command: ["-conf", "/Corefile"]
+    volumes: ["./config/Corefile.upstream:/Corefile:ro"]
+    networks: {lab: {ipv4_address: 10.10.0.3}}
+  resolver:
+    image: coredns/coredns:1.11.3
+    command: ["-conf", "/Corefile"]
+    volumes: ["./config/Corefile.resolver:/Corefile:ro"]
+    depends_on: [upstream]
+    networks: {lab: {ipv4_address: 10.10.0.2}}
+  zeek:                       # shares the resolver's network namespace, sees all DNS legs
+    image: zeek/zeek:lts
+    network_mode: "service:resolver"
+    cap_add: [NET_RAW, NET_ADMIN]
+    working_dir: /logs
+    command: ["zeek", "-C", "-i", "eth0", "local", "LogAscii::use_json=T"]
+    volumes: ["${RUN_DIR}/zeek:/logs"]
+  capture:
+    image: nicolaka/netshoot
+    network_mode: "service:resolver"
+    cap_add: [NET_RAW, NET_ADMIN]
+    command: ["tcpdump", "-i", "eth0", "-U", "-w", "/pcap/capture.pcap"]
+    volumes: ["${RUN_DIR}:/pcap"]
+  ecobee: {<<: *device, environment: {<<: *env, DEVICE: ecobee}, networks: {lab: {ipv4_address: 10.10.0.11}}}
+  senseu: {<<: *device, environment: {<<: *env, DEVICE: senseu}, networks: {lab: {ipv4_address: 10.10.0.12}}}
+  pc01:   {<<: *device, environment: {<<: *env, DEVICE: pc01},   networks: {lab: {ipv4_address: 10.10.0.21}}}
+  nas01:  {<<: *device, environment: {<<: *env, DEVICE: nas01},  networks: {lab: {ipv4_address: 10.10.0.31}}}
+networks:
+  lab:
+    internal: true            # no route out: DGA names never leave the lab
+    ipam: {config: [{subnet: 10.10.0.0/24}]}

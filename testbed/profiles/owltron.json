@@ -1,0 +1,39 @@
+{
+  "device_id": "owltron",
+  "group": "iomt",
+  "ip": "10.10.0.13",
+  "mac": "fc:67:1f:f7:cb:07",
+  "observability": "partial",
+  "table_name": "Owltron_Camera",
+  "cache_policy": "honour_ttl",
+  "a_aaaa_gap_ms": [
+    1,
+    10
+  ],
+  "observed_hours": 55.85,
+  "reboots_per_day": 0.14285714285714285,
+  "names": [
+    {
+      "name": "1.137.168.192.in-addr.arpa",
+      "ttl": 0.0,
+      "qtypes": [
+        "PTR"
+      ],
+      "ttl_source": "DATA",
+      "events": 1050,
+      "timer_s": 191.49,
+      "median_gap_s": 188.9,
+      "jitter": 0.02
+    }
+  ],
+  "nx_template": [],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  },
+  "note": "Resolves cloud names over HTTPS (h2.iot-dns.com): only the gateway PTR is visible in plain DNS."
+}

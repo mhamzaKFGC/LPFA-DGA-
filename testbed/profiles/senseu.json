@@ -1,0 +1,52 @@
+{
+  "device_id": "senseu",
+  "group": "iomt",
+  "ip": "10.10.0.12",
+  "mac": "34:94:54:f0:db:f0",
+  "observability": "full",
+  "table_name": "SenseUBaby",
+  "cache_policy": "honour_ttl",
+  "a_aaaa_gap_ms": [
+    1,
+    10
+  ],
+  "observed_hours": 55.52,
+  "reboots_per_day": 0.14285714285714285,
+  "names": [
+    {
+      "name": "v2.sense-u.com",
+      "ttl": 60.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 577,
+      "timer_s": 346.4,
+      "median_gap_s": 433.46,
+      "jitter": 0.5,
+      "boot_delay_s": 29.4
+    },
+    {
+      "name": "mq.us.sense-u.com",
+      "ttl": 600.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 468,
+      "timer_s": 427.08,
+      "median_gap_s": 52.99,
+      "jitter": 0.5,
+      "boot_delay_s": 28.9
+    }
+  ],
+  "nx_template": [],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  }
+}

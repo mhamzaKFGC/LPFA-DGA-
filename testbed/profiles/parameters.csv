@@ -1,0 +1,49 @@
+device,parameter,source_type,source_detail
+ecobee,names,DATA,DATA dns_records.csv
+ecobee,timers,DATA,DATA (observed hours / events)
+ecobee,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+ecobee,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+ecobee,boot_delay_s,DATA,DATA Power capture
+ecobee,reboots_per_day,SYN,SYN
+senseu,names,DATA,DATA dns_records.csv
+senseu,timers,DATA,DATA (observed hours / events)
+senseu,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+senseu,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+senseu,boot_delay_s,DATA,DATA Power capture
+senseu,reboots_per_day,SYN,SYN
+owltron,names,DATA,DATA dns_records.csv
+owltron,timers,DATA,DATA (observed hours / events)
+owltron,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+owltron,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+owltron,boot_delay_s,DATA,DATA Power capture
+owltron,reboots_per_day,SYN,SYN
+pager,names,DATA,DATA dns_records.csv
+pager,timers,DATA,DATA (observed hours / events)
+pager,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+pager,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+pager,boot_delay_s,DATA,DATA Power capture
+pager,reboots_per_day,SYN,SYN
+singcall,names,DATA,DATA dns_records.csv
+singcall,timers,DATA,DATA (observed hours / events)
+singcall,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+singcall,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+singcall,boot_delay_s,DATA,DATA Power capture
+singcall,reboots_per_day,SYN,SYN
+m1t,names,DATA,DATA dns_records.csv
+m1t,timers,DATA,DATA (observed hours / events)
+m1t,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+m1t,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+m1t,boot_delay_s,DATA,DATA Power capture
+m1t,reboots_per_day,SYN,SYN
+blink,names,DATA,DATA dns_records.csv
+blink,timers,DATA,DATA (observed hours / events)
+blink,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+blink,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+blink,boot_delay_s,DATA,DATA Power capture
+blink,reboots_per_day,SYN,SYN
+pc01,names,DATA,DATA dns_records.csv
+pc01,timers,DATA,DATA (observed hours / events)
+pc01,ttl,DATA,"DATA dns_responses_per_domain.csv, SYN where marked"
+pc01,cache_policy,DATA,"DATA (gap vs TTL rule, data_pipeline.md 4.1)"
+pc01,boot_delay_s,DATA,DATA Power capture
+pc01,reboots_per_day,SYN,SYN

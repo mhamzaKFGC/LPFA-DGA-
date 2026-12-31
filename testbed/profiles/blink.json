@@ -1,0 +1,82 @@
+{
+  "device_id": "blink",
+  "group": "iomt",
+  "ip": "10.10.0.17",
+  "mac": "90:11:95:16:40:3b",
+  "observability": "full",
+  "table_name": "Blink_Camera",
+  "cache_policy": "honour_ttl",
+  "a_aaaa_gap_ms": [
+    1,
+    10
+  ],
+  "observed_hours": 55.51,
+  "reboots_per_day": 0.14285714285714285,
+  "names": [
+    {
+      "name": "rest-hw-u053.immedia-semi.com",
+      "ttl": 22.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 15,
+      "timer_s": 13322.4,
+      "jitter": 0.5,
+      "boot_delay_s": 0.2
+    },
+    {
+      "name": "ccs-u053.immedia-semi.com",
+      "ttl": 60.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 5,
+      "timer_s": 39967.2,
+      "jitter": 0.5,
+      "boot_delay_s": 5.6
+    },
+    {
+      "name": "is-cam-u053.immedia-semi.com",
+      "ttl": 60.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 5,
+      "timer_s": 39967.2,
+      "jitter": 0.5,
+      "boot_delay_s": 6.6
+    },
+    {
+      "name": "m2-cam-u053.immedia-semi.com",
+      "ttl": 57.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 2,
+      "jitter": 0.5
+    },
+    {
+      "name": "rest-u053.immedia-semi.com",
+      "ttl": 60.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 1,
+      "jitter": 0.5
+    }
+  ],
+  "nx_template": [],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  }
+}

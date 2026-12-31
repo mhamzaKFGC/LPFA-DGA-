@@ -1,0 +1,47 @@
+{
+  "device_id": "singcall",
+  "group": "iomt",
+  "ip": "10.10.0.15",
+  "mac": "1c:90:ff:e6:e2:4b",
+  "observability": "full",
+  "table_name": "Singcall",
+  "cache_policy": "honour_ttl",
+  "a_aaaa_gap_ms": [
+    1,
+    10
+  ],
+  "observed_hours": 29.36,
+  "reboots_per_day": 0.14285714285714285,
+  "names": [
+    {
+      "name": "m2.tuyaus.com",
+      "ttl": 19.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 12,
+      "timer_s": 8808.0,
+      "jitter": 0.5
+    },
+    {
+      "name": "a3.tuyaus.com",
+      "ttl": 41.5,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 1,
+      "jitter": 0.5
+    }
+  ],
+  "nx_template": [],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  }
+}

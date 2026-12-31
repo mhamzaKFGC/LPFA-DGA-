@@ -1,0 +1,11 @@
+{
+  "device_id": "nas01", "group": "infrastructure", "ip": "10.10.0.31", "observability": "full",
+  "cache_policy": "honour_ttl", "a_aaaa_gap_ms": [1, 10], "reboots_per_day": 0.0714,
+  "note": "FULLY SYNTHETIC placeholder (see docs/paper_framing.md section 5). Names use the reserved .lab suffix.",
+  "names": [
+    {"name": "pool.ntp-placeholder.lab", "ttl": 300, "qtypes": ["A"], "boot_delay_s": 5, "timer_s": 1024, "jitter": 0.05},
+    {"name": "update.nas-placeholder.lab", "ttl": 3600, "qtypes": ["A"], "boot_delay_s": 8, "timer_s": 21600, "jitter": 0.1},
+    {"name": "cloud.nas-placeholder.lab", "ttl": 300, "qtypes": ["A", "AAAA"], "boot_delay_s": 9, "timer_s": 900, "jitter": 0.2}
+  ],
+  "nx_template": [{"pattern": "{d}.{c}.{b}.10.in-addr.arpa", "qtype": "PTR", "per_hour": 4}]
+}

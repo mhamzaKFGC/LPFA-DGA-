@@ -1,0 +1,23 @@
+{
+    "seed":  1,
+    "start_utc":  "2027-01-04T00:00:00Z",
+    "days":  0.0417,
+    "devices":  [
+                    "ecobee",
+                    "senseu",
+                    "pc01",
+                    "nas01"
+                ],
+    "resolver_ip":  "10.10.0.2",
+    "run_id":  "lab_test",
+    "infections":  [
+                       {
+                           "device":  "pc01",
+                           "family":  "necurs",
+                           "variant":  "a",
+                           "start_day":  1,
+                           "start_time_utc":  "00:10",
+                           "retry_s":  14400
+                       }
+                   ]
+}

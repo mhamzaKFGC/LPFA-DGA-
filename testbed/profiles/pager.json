@@ -1,0 +1,50 @@
+{
+  "device_id": "pager",
+  "group": "iomt",
+  "ip": "10.10.0.14",
+  "mac": "fc:67:1f:e1:9e:58",
+  "observability": "full",
+  "table_name": "Multifunctional_Pager",
+  "cache_policy": "honour_ttl",
+  "a_aaaa_gap_ms": [
+    1,
+    10
+  ],
+  "observed_hours": 55.88,
+  "reboots_per_day": 0.14285714285714285,
+  "names": [
+    {
+      "name": "m2.tuyaus.com",
+      "ttl": 22.0,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 257,
+      "timer_s": 782.75,
+      "median_gap_s": 485.86,
+      "jitter": 0.5
+    },
+    {
+      "name": "a3.tuyaus.com",
+      "ttl": 12.5,
+      "qtypes": [
+        "A"
+      ],
+      "ttl_source": "DATA",
+      "events": 35,
+      "timer_s": 5747.66,
+      "median_gap_s": 4624.69,
+      "jitter": 0.5
+    }
+  ],
+  "nx_template": [],
+  "sources": {
+    "names": "DATA dns_records.csv",
+    "timers": "DATA (observed hours / events)",
+    "ttl": "DATA dns_responses_per_domain.csv, SYN where marked",
+    "cache_policy": "DATA (gap vs TTL rule, data_pipeline.md 4.1)",
+    "boot_delay_s": "DATA Power capture",
+    "reboots_per_day": "SYN"
+  }
+}

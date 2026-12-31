@@ -1,0 +1,367 @@
+.:53 {
+  errors
+  template IN A {
+    match "^_https\._tcp\.ppa1\.novemberain\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.1"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^_https\._tcp\.ppa1\.novemberain\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::1"
+    fallthrough
+  }
+  template IN A {
+    match "^api\.snapcraft\.io\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.2"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^api\.snapcraft\.io\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::2"
+    fallthrough
+  }
+  template IN A {
+    match "^arthur-production-storage-us-east-1\.s3-accelerate\.amazonaws\.com\.$"
+    answer "{{ .Name }} 60 IN A 10.20.0.3"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^arthur-production-storage-us-east-1\.s3-accelerate\.amazonaws\.com\.$"
+    answer "{{ .Name }} 60 IN AAAA fd00:20::3"
+    fallthrough
+  }
+  template IN A {
+    match "^arthurbee\.cocoon\.life\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.4"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^arthurbee\.cocoon\.life\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::4"
+    fallthrough
+  }
+  template IN A {
+    match "^ca\.archive\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.5"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^ca\.archive\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::5"
+    fallthrough
+  }
+  template IN A {
+    match "^canonical-lgw01\.cdn\.snapcraftcontent\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.6"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^canonical-lgw01\.cdn\.snapcraftcontent\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::6"
+    fallthrough
+  }
+  template IN A {
+    match "^cdn\.fwupd\.org\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.7"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^cdn\.fwupd\.org\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::7"
+    fallthrough
+  }
+  template IN A {
+    match "^changelogs\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.8"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^changelogs\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::8"
+    fallthrough
+  }
+  template IN A {
+    match "^cloud\.nas-placeholder\.lab\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.9"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^cloud\.nas-placeholder\.lab\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::9"
+    fallthrough
+  }
+  template IN A {
+    match "^cm-idt\.ecobee\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.10"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^cm-idt\.ecobee\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::a"
+    fallthrough
+  }
+  template IN A {
+    match "^connectivity-check\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.11"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^connectivity-check\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::b"
+    fallthrough
+  }
+  template IN A {
+    match "^dl\.google\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.12"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^dl\.google\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::c"
+    fallthrough
+  }
+  template IN A {
+    match "^download\.docker\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.13"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^download\.docker\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::d"
+    fallthrough
+  }
+  template IN A {
+    match "^download\.virtualbox\.org\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.14"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^download\.virtualbox\.org\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::e"
+    fallthrough
+  }
+  template IN A {
+    match "^esm\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.15"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^esm\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::f"
+    fallthrough
+  }
+  template IN A {
+    match "^events\.ecobee\.com\.$"
+    answer "{{ .Name }} 172 IN A 10.20.0.16"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^events\.ecobee\.com\.$"
+    answer "{{ .Name }} 172 IN AAAA fd00:20::10"
+    fallthrough
+  }
+  template IN A {
+    match "^facebook\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.17"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^facebook\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::11"
+    fallthrough
+  }
+  template IN A {
+    match "^global\.stun\.twilio\.com\.$"
+    answer "{{ .Name }} 120 IN A 10.20.0.18"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^global\.stun\.twilio\.com\.$"
+    answer "{{ .Name }} 120 IN AAAA fd00:20::12"
+    fallthrough
+  }
+  template IN A {
+    match "^global\.turn\.twilio\.com\.$"
+    answer "{{ .Name }} 120 IN A 10.20.0.19"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^global\.turn\.twilio\.com\.$"
+    answer "{{ .Name }} 120 IN AAAA fd00:20::13"
+    fallthrough
+  }
+  template IN A {
+    match "^home-fw\.ecobee\.com\.$"
+    answer "{{ .Name }} 205 IN A 10.20.0.20"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^home-fw\.ecobee\.com\.$"
+    answer "{{ .Name }} 205 IN AAAA fd00:20::14"
+    fallthrough
+  }
+  template IN A {
+    match "^home-monitor\.ecobee\.com\.$"
+    answer "{{ .Name }} 120 IN A 10.20.0.21"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^home-monitor\.ecobee\.com\.$"
+    answer "{{ .Name }} 120 IN AAAA fd00:20::15"
+    fallthrough
+  }
+  template IN A {
+    match "^logs-01\.loggly\.com\.$"
+    answer "{{ .Name }} 17 IN A 10.20.0.22"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^logs-01\.loggly\.com\.$"
+    answer "{{ .Name }} 17 IN AAAA fd00:20::16"
+    fallthrough
+  }
+  template IN A {
+    match "^metrics\.pl-prod\.ecobee\.com\.$"
+    answer "{{ .Name }} 194 IN A 10.20.0.23"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^metrics\.pl-prod\.ecobee\.com\.$"
+    answer "{{ .Name }} 194 IN AAAA fd00:20::17"
+    fallthrough
+  }
+  template IN A {
+    match "^microsoft\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.24"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^microsoft\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::18"
+    fallthrough
+  }
+  template IN A {
+    match "^motd\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.25"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^motd\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::19"
+    fallthrough
+  }
+  template IN A {
+    match "^mq\.us\.sense-u\.com\.$"
+    answer "{{ .Name }} 600 IN A 10.20.0.26"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^mq\.us\.sense-u\.com\.$"
+    answer "{{ .Name }} 600 IN AAAA fd00:20::1a"
+    fallthrough
+  }
+  template IN A {
+    match "^mqtt\.2030\.ltsapis\.goog\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.27"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^mqtt\.2030\.ltsapis\.goog\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::1b"
+    fallthrough
+  }
+  template IN A {
+    match "^mqtt\.prod\.encore\.ecobee\.com\.$"
+    answer "{{ .Name }} 224 IN A 10.20.0.28"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^mqtt\.prod\.encore\.ecobee\.com\.$"
+    answer "{{ .Name }} 224 IN AAAA fd00:20::1c"
+    fallthrough
+  }
+  template IN A {
+    match "^ntp\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.29"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^ntp\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::1d"
+    fallthrough
+  }
+  template IN A {
+    match "^packages\.emqx\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.30"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^packages\.emqx\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::1e"
+    fallthrough
+  }
+  template IN A {
+    match "^packages\.microsoft\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.31"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^packages\.microsoft\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::1f"
+    fallthrough
+  }
+  template IN A {
+    match "^pool\.ntp-placeholder\.lab\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.32"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^pool\.ntp-placeholder\.lab\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::20"
+    fallthrough
+  }
+  template IN A {
+    match "^ppa1\.novemberain\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.33"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^ppa1\.novemberain\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::21"
+    fallthrough
+  }
+  template IN A {
+    match "^security\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN A 10.20.0.34"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^security\.ubuntu\.com\.$"
+    answer "{{ .Name }} 300 IN AAAA fd00:20::22"
+    fallthrough
+  }
+  template IN A {
+    match "^update\.nas-placeholder\.lab\.$"
+    answer "{{ .Name }} 3600 IN A 10.20.0.35"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^update\.nas-placeholder\.lab\.$"
+    answer "{{ .Name }} 3600 IN AAAA fd00:20::23"
+    fallthrough
+  }
+  template IN A {
+    match "^v2\.sense-u\.com\.$"
+    answer "{{ .Name }} 60 IN A 10.20.0.36"
+    fallthrough
+  }
+  template IN AAAA {
+    match "^v2\.sense-u\.com\.$"
+    answer "{{ .Name }} 60 IN AAAA fd00:20::24"
+    fallthrough
+  }
+  template ANY ANY {
+    rcode NXDOMAIN
+    authority ". 60 IN SOA ns.lab. admin.lab. 1 60 60 60 60"
+  }
+}

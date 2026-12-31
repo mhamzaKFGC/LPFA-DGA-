@@ -1,0 +1,61 @@
+{
+  "ecobee_nxdomain_responses": 34,
+  "ecobee_all_mshome": true,
+  "ecobee": {
+    "events": 3947,
+    "queries": 7890,
+    "artifact_events": 36,
+    "hours": 55.86,
+    "cache_policy": "no_cache"
+  },
+  "senseu": {
+    "events": 1045,
+    "queries": 2021,
+    "artifact_events": 0,
+    "hours": 55.52,
+    "cache_policy": "honour_ttl"
+  },
+  "owltron": {
+    "events": 1050,
+    "queries": 1050,
+    "artifact_events": 0,
+    "hours": 55.85,
+    "cache_policy": "honour_ttl"
+  },
+  "pager": {
+    "events": 292,
+    "queries": 333,
+    "artifact_events": 0,
+    "hours": 55.88,
+    "cache_policy": "honour_ttl"
+  },
+  "singcall": {
+    "events": 13,
+    "queries": 100,
+    "artifact_events": 0,
+    "hours": 29.36,
+    "cache_policy": "honour_ttl"
+  },
+  "m1t": {
+    "events": 50,
+    "queries": 78,
+    "artifact_events": 0,
+    "hours": 55.72,
+    "cache_policy": "honour_ttl"
+  },
+  "blink": {
+    "events": 28,
+    "queries": 28,
+    "artifact_events": 0,
+    "hours": 55.51,
+    "cache_policy": "honour_ttl"
+  },
+  "pc_nxdomain_responses": 753,
+  "pc01": {
+    "events": 13211,
+    "queries": 25288,
+    "artifact_events": 0,
+    "hours": 54.78,
+    "cache_policy": "no_cache"
+  }
+}
