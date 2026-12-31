@@ -48,6 +48,20 @@ class T(unittest.TestCase):
             subprocess.check_call([sys.executable, os.path.join(ROOT, "tools/pipeline.py"), "join", run], stdout=subprocess.DEVNULL)
             self.assertEqual(json.load(open(run + "/join_report.json"))["match_rate"], 1.0)
 
+    def test_join_ignores_upstream_lines(self):    # Zeek logs device->resolver and resolver->upstream
+        with tempfile.TemporaryDirectory() as t:
+            os.mkdir(t + "/zeek")
+            q = {"ts": 1.0, "trans_id": 7, "query": "a.lab", "qtype_name": "A", "rcode_name": "NOERROR"}
+            with open(t + "/zeek/dns.log", "w") as f:
+                f.write(json.dumps({**q, "id.orig_h": "10.10.0.11", "id.resp_h": "10.10.0.2"}) + "\n")
+                f.write(json.dumps({**q, "id.orig_h": "10.10.0.2", "id.resp_h": "10.10.0.3"}) + "\n")
+            with open(t + "/truth_lookups_ecobee.jsonl", "w") as f:
+                f.write(json.dumps({"src_ip": "10.10.0.11", "trans_id": 7, "qname": "a.lab", "qtype": "A", "ts": 1.0, "label": "clean", "device_id": "ecobee"}) + "\n")
+            subprocess.check_call([sys.executable, os.path.join(ROOT, "tools/pipeline.py"), "join", t], stdout=subprocess.DEVNULL)
+            rep = json.load(open(t + "/join_report.json"))
+            self.assertEqual((rep["dns_lines"], rep["dns_without_truth"], rep["events"], rep["match_rate"]), (1, 0, 1, 1.0))
+            self.assertNotIn("unlabelled", open(t + "/events_labelled.csv").read())
+
 
 if __name__ == "__main__":
     unittest.main()

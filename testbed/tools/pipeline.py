@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Group DNS log lines into lookup events and join them with ground truth.
   pipeline.py events <dns.log(json lines)> <out events.csv> [--resolver-ip IP]
-  pipeline.py join   <run dir> [--dns FILE]        -> <run dir>/events_labelled.csv + join_report.json
+  pipeline.py join   <run dir> [--dns FILE] [--resolver-ip IP] -> <run dir>/events_labelled.csv + join_report.json
 Input fields are Zeek dns.log fields (id.orig_h, trans_id, query, qtype_name, rcode_name, ts)."""
 import argparse, csv, json, os
 from collections import defaultdict
 
 PAIR_S, RETX_S, JOIN_S = 0.100, 10.0, 5.0     # data_pipeline.md section 4, scenarios.md 7.3
+RESOLVER_IP = "10.10.0.2"                       # lab/docker-compose.yml
 
 
 def read_dns(path, resolver_ip=None):
@@ -51,6 +52,13 @@ def cmd_events(a):
     print(len(ev), "events from", sum(e["n_queries"] for e in ev), "queries")
 
 
+def run_resolver_ip(d):
+    """Resolver IP from the scenario in run_meta.json; older lab runs do not have it, so fall back to the lab's address."""
+    p = os.path.join(d, "run_meta.json")
+    scn = json.load(open(p)).get("scenario") if os.path.exists(p) else None
+    return scn.get("resolver_ip", RESOLVER_IP) if isinstance(scn, dict) else RESOLVER_IP
+
+
 def cmd_join(a):
     d = a.run
     zeek = os.path.join(d, "zeek", "dns.log")
@@ -62,7 +70,9 @@ def cmd_join(a):
     idx = defaultdict(list)
     for t in truth:
         idx[(t["src_ip"], t.get("trans_id"), t["qname"], t["qtype"])].append(t)
-    rows, miss = read_dns(dns), 0
+    # Zeek also sees the resolver's own queries to the upstream; only device-to-resolver lines have ground truth.
+    resolver_ip = a.resolver_ip or run_resolver_ip(d)
+    rows, miss = read_dns(dns, resolver_ip), 0
     for r in rows:
         r["_truth"] = None
         c = idx.get((r["id.orig_h"], r["trans_id"], r["query"].lower().rstrip("."), r["qtype_name"]), [])
@@ -82,7 +92,7 @@ def cmd_join(a):
         w = csv.writer(f); w.writerow(["ts", "device_id", "src_ip", "qname", "qtypes", "n_queries", "rcodes", "label"])
         for e in ev:
             w.writerow([f"{e['ts']:.6f}", e["device_id"], e["src_ip"], e["qname"], "+".join(sorted(e["_t"])), e["n_queries"], "+".join(sorted(e["rcodes"])), e["label"]])
-    rep = dict(dns_lines=len(rows), dns_without_truth=miss, truth_lines=len(truth), truth_without_dns=unmatched_truth,
+    rep = dict(resolver_ip=resolver_ip, dns_lines=len(rows), dns_without_truth=miss, truth_lines=len(truth), truth_without_dns=unmatched_truth,
                events=len(ev), match_rate=round(1 - unmatched_truth / max(1, len(truth)), 5))
     json.dump(rep, open(os.path.join(d, "join_report.json"), "w"), indent=2); print(rep)
 
@@ -90,5 +100,5 @@ def cmd_join(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     e = sp.add_parser("events"); e.add_argument("dns"); e.add_argument("out"); e.add_argument("--resolver-ip")
-    j = sp.add_parser("join"); j.add_argument("run"); j.add_argument("--dns")
+    j = sp.add_parser("join"); j.add_argument("run"); j.add_argument("--dns"); j.add_argument("--resolver-ip")
     a = ap.parse_args(); (cmd_events if a.cmd == "events" else cmd_join)(a)
